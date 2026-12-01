@@ -12,11 +12,15 @@
     }
   },
   "scripts": {
-    "build": "tsup src/index.ts --format esm --dts",
-    "dev": "tsup src/index.ts --format esm --dts --watch",
+    "build": "tsup src/index.tsx --format esm --dts --external react --external react-dom",
+    "dev": "tsup src/index.tsx --format esm --dts --external react --external react-dom --watch",
     "lint": "eslint src test",
     "lint:fix": "eslint src test --fix",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   }
 }

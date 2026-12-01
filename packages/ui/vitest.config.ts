@@ -5,7 +5,7 @@ export default defineConfig({
     environment: 'jsdom',
     coverage: {
       provider: 'v8',
-      include: ['src/button.ts', 'src/card.ts'],
+      include: ['src/button.tsx', 'src/card.tsx'],
       thresholds: {
         statements: 90,
         branches: 90,

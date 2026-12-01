@@ -5,6 +5,6 @@ export default defineConfig({
   server: { host: '127.0.0.1' },
   test: {
     environment: 'jsdom',
-    include: ['test/**/*.test.ts']
+    include: ['test/**/*.test.ts', 'test/**/*.test.tsx']
   }
 })

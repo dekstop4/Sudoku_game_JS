@@ -77,6 +77,7 @@ a {
 }
 
 .site-nav a:hover,
+.site-nav a.is-active,
 .text-link:hover {
   color: var(--green);
 }
@@ -136,6 +137,48 @@ a {
   margin-right: 11px;
   color: var(--green);
   font-weight: 700;
+}
+
+.intro-section {
+  margin-top: 52px;
+}
+
+.intro-section h2,
+.content-page > h1 {
+  font: 800 30px Manrope, sans-serif;
+}
+
+.intro-section > p,
+.page-lead {
+  max-width: 700px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.difficulty-cards,
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.difficulty-cards .card,
+.content-grid .card {
+  padding: 22px;
+}
+
+.content-page > .card {
+  margin-top: 18px;
+}
+
+.detail-list {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 0;
+  padding-left: 22px;
+  color: #506159;
+  line-height: 1.6;
 }
 
 .button {
@@ -244,7 +287,8 @@ a {
   font-weight: 500;
 }
 
-.sudoku-cell[readonly] {
+.sudoku-cell[readonly],
+.sudoku-cell.is-given {
   color: #293d32;
   background: #f1f5f1;
   font-weight: 700;
@@ -285,6 +329,10 @@ a {
   text-align: center;
   font-size: 14px;
   font-weight: 600;
+}
+
+.game-result.is-success {
+  color: var(--green);
 }
 
 .keyboard-help {
