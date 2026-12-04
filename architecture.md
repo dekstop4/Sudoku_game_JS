@@ -13,9 +13,11 @@ apps/web/
   src/
     game/sudoku.ts       # типы сетки, генератор и проверка правил
     pages/               # React-страницы
-    main.tsx             # React root и маршрутизация
+    app.tsx              # композиция приложения и маршрутизация
+    main.tsx             # React root и точка входа
     styles.css
   test/
+    app-interactions.test.tsx
   package.json
   tsconfig.json
   vite.config.ts
@@ -46,19 +48,24 @@ packages/ui/
 
 ## Библиотеки и инструменты
 
-Точные диапазоны версий указаны в корневом и workspace `package.json`.
+Версии ниже соответствуют диапазонам из корневого и workspace `package.json`.
 
-| Пакет | Назначение |
-| --- | --- |
-| React / React DOM | Компонентный UI и отображение приложения |
-| React Router DOM | Клиентская маршрутизация |
-| TypeScript | Типизация приложения и UI-библиотеки |
-| Vite | Dev-сервер и сборка приложения |
-| Vitest | Unit-тестирование |
-| `@vitest/coverage-v8` | Отчёт покрытия тестами |
-| `tsup` | Сборка UI-библиотеки и деклараций |
-| ESLint / `typescript-eslint` | Проверка TypeScript-кода |
-| jsdom | DOM-окружение тестов |
+| Пакет | Версия | Назначение |
+| --- | --- | --- |
+| React | `^19.2.0` | Компонентный UI |
+| React DOM | `^19.2.0` | Отображение React-приложения |
+| React Router DOM | `^6.30.1` | Клиентская маршрутизация |
+| TypeScript | `5.8.3` | Типизация приложения и UI-библиотеки |
+| Vite | `^7.1.11` | Dev-сервер и сборка приложения |
+| Vitest | `^3.2.4` | Unit-тестирование |
+| `@vitest/coverage-v8` | `^3.2.4` | Отчёт покрытия тестами |
+| `@testing-library/react` | `^16.3.3` | Интерактивное тестирование React-компонентов |
+| `tsup` | `8.4.0` | Сборка UI-библиотеки и деклараций |
+| ESLint | `9.24.0` | Проверка TypeScript-кода |
+| `@eslint/js` | `9.24.0` | Базовая конфигурация ESLint |
+| `typescript-eslint` | `8.29.1` | Поддержка TypeScript в ESLint |
+| `globals` | `^17.13.0` | Описания глобальных переменных для ESLint |
+| jsdom | `26.0.0` | DOM-окружение тестов |
 
 ## Игровая логика
 

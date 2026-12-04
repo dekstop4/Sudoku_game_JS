@@ -23,6 +23,21 @@ describe('Sudoku generation and validation', () => {
     expect(solution.flat().every((cell) => cell !== null)).toBe(true)
   })
 
+  it('generates uniquely solvable hard puzzles for deterministic seeds', () => {
+    for (let seed = 1; seed <= 8; seed += 1) {
+      let state = seed
+      const random = (): number => {
+        state = (state * 1664525 + 1013904223) >>> 0
+        return state / 0x100000000
+      }
+      const { puzzle } = generatePuzzle('hard', random)
+      const clues = puzzle.flat().filter((cell) => cell !== null).length
+
+      expect(clues).toBeGreaterThanOrEqual(29)
+      expect(getSolutionCount(puzzle)).toBe(1)
+    }
+  })
+
   it('detects duplicates in rows, columns, and boxes', () => {
     const grid = [
       [1, null, null, null, null, null, null, null, null],

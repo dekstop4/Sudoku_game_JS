@@ -16,6 +16,7 @@ export default tseslint.config(
     },
     rules: {
       indent: ['error', 2],
+      'padded-blocks': ['error', 'never'],
       semi: ['error', 'never'],
       'no-multiple-empty-lines': ['error', { max: 1, maxEOF: 0 }],
       'no-trailing-spaces': 'error',
