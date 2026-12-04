@@ -64,6 +64,8 @@ packages/ui/
 | ESLint | `9.24.0` | Проверка TypeScript-кода |
 | `@eslint/js` | `9.24.0` | Базовая конфигурация ESLint |
 | `typescript-eslint` | `8.29.1` | Поддержка TypeScript в ESLint |
+| `eslint-plugin-import` | `^2.32.0` | Проверка порядка импортов |
+| `eslint-plugin-react-hooks` | `^7.1.1` | Проверка правил React Hooks и зависимостей эффектов |
 | `globals` | `^17.13.0` | Описания глобальных переменных для ESLint |
 | jsdom | `26.0.0` | DOM-окружение тестов |
 

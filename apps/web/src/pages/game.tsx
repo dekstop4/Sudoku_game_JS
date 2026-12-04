@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-
 import {
   Button,
   Card,
@@ -8,8 +7,8 @@ import {
   PageLayout,
   SudokuBoard
 } from '@sudoku/ui'
-import { generatePuzzle, isValidEntry } from '../game/sudoku'
 
+import { generatePuzzle, isValidEntry } from '../game/sudoku'
 import type { Difficulty, Grid } from '../game/sudoku'
 
 type GameResult = 'idle' | 'incomplete' | 'incorrect' | 'solved'

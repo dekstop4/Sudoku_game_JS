@@ -69,12 +69,17 @@ afterEach(() => {
 describe('application routes and game interactions', () => {
   it.each([
     ['/game/medium', 'medium'],
-    ['/game/hard', 'hard'],
-    ['/game/unknown', 'easy']
+    ['/game/hard', 'hard']
   ])('opens %s at the expected difficulty', (path, difficulty) => {
     renderAppAt(path)
 
     expect(screen.getByRole('combobox', { name: 'Сложность' })).toHaveProperty('value', difficulty)
+  })
+
+  it('renders the not-found page for an unsupported game difficulty', () => {
+    renderAppAt('/game/unknown')
+
+    expect(screen.getByText('Страница не найдена')).toBeTruthy()
   })
 
   it('renders the not-found page for unknown routes', () => {

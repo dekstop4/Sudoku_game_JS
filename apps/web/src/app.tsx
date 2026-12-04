@@ -1,6 +1,6 @@
 import { BrowserRouter, Route, Routes, useParams } from 'react-router-dom'
-
 import { SiteHeader } from '@sudoku/ui'
+
 import { AboutPage } from './pages/about'
 import { GamePage } from './pages/game'
 import { HomePage } from './pages/home'
@@ -10,8 +10,12 @@ import type { Difficulty } from './game/sudoku'
 
 function GameRoute() {
   const { difficulty } = useParams()
-  const selectedDifficulty: Difficulty =
-    difficulty === 'medium' || difficulty === 'hard' ? difficulty : 'easy'
+
+  if (difficulty !== 'easy' && difficulty !== 'medium' && difficulty !== 'hard') {
+    return <NotFoundPage />
+  }
+
+  const selectedDifficulty: Difficulty = difficulty
 
   return <GamePage key={selectedDifficulty} difficulty={selectedDifficulty} />
 }
